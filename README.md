@@ -6,6 +6,11 @@
 - `pi/`       Python USB link
 - `tests/`    pytest suite
 
+## WARNING
+ This isn't done yet; I still didn't check on my sys but I:
+
+ 9 protocol tests passed, 30 ARM64 tests were skipped, and ESP-IDF wasn't built.
+
 ## Dependencies
     sudo apt install git make gcc python3-venv
     # x86-64 test host only:
